@@ -1,0 +1,85 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="Page-1" id="p1">
+    <mxGraphModel dx="1188" dy="729" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=13;dashed=1;" value="" vertex="1">
+          <mxGeometry height="115" width="230" x="200" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;" value="Ярус 1: /&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="180" x="210" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="ellipse;aspect=fixed;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;" value="&lt;b&gt;1&lt;/b&gt;&lt;br&gt;C/D" vertex="1">
+          <mxGeometry height="70" width="70" x="225" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=13;dashed=1;" value="" vertex="1">
+          <mxGeometry height="100" width="480" x="200" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;" value="Ярус 3: +" vertex="1">
+          <mxGeometry height="40" width="180" x="210" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="ellipse;aspect=fixed;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;5&lt;/b&gt;&lt;br&gt;t3+t1" vertex="1">
+          <mxGeometry height="70" width="70" x="295" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="ellipse;aspect=fixed;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;6&lt;/b&gt;&lt;br&gt;t2+t4" vertex="1">
+          <mxGeometry height="70" width="70" x="515" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=13;dashed=1;" value="" vertex="1">
+          <mxGeometry height="100" width="480" x="200" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;" value="Ярус 4: *&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="180" x="210" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="1" style="ellipse;aspect=fixed;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="&lt;b&gt;7&lt;/b&gt;&lt;br&gt;G*t6" vertex="1">
+          <mxGeometry height="70" width="70" x="515" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=13;dashed=1;" value="" vertex="1">
+          <mxGeometry height="100" width="480" x="200" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;" value="Ярус 5: +" vertex="1">
+          <mxGeometry height="40" width="180" x="210" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="ellipse;aspect=fixed;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;8&lt;/b&gt;&lt;br&gt;t5+t7" vertex="1">
+          <mxGeometry height="70" width="70" x="405" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" edge="1" parent="1" source="c5" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="c13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" edge="1" parent="1" source="c6" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="c14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" edge="1" parent="1" source="c14" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="c17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" edge="1" parent="1" source="c13" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="c20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" edge="1" parent="1" source="c17" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="c20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gr79jJnryjeDuKE-qzyQ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=13;dashed=1;" value="" vertex="1">
+          <mxGeometry height="115" width="230" x="450" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="ellipse;aspect=fixed;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;" value="&lt;b&gt;2&lt;/b&gt;&lt;br&gt;K/L" vertex="1">
+          <mxGeometry height="70" width="70" x="335" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="ellipse;aspect=fixed;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;3&lt;/b&gt;&lt;br&gt;A+B" vertex="1">
+          <mxGeometry height="70" width="70" x="475" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="ellipse;aspect=fixed;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;4&lt;/b&gt;&lt;br&gt;M+N" vertex="1">
+          <mxGeometry height="70" width="70" x="585" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;" value="Ярус 2: +&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="180" x="460" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" edge="1" parent="1" source="c9" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="c13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" edge="1" parent="1" source="c10" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="c14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
